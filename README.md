@@ -1,4 +1,4 @@
-const { ethers } = require("ethers");
+const {  } = require("ethers");
 
 const eth = "1.5";
 
