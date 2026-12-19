@@ -1,6 +1,6 @@
 const { ethers } = require("ethers");
 
-const eth = "1.5";
+const eth = "";
 
 const wei = ethers.parseEther(eth);
 const convertedETH = ethers.formatEther(wei);
